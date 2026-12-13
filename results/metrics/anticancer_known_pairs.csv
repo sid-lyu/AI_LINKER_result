@@ -1,0 +1,469 @@
+agonist,agonist_logS,agonist_source,anticancer,anticancer_cls,anticancer_broad,anticancer_systemic,anticancer_logS,anticancer_source,pair_min_logS,pair_mean_logS
+SR-717,-2.4569285332311672,calibrated prediction,Hydroxyurea,antimetabolite,True,True,1.1189,AqSolDB,-2.4569285332311672,-0.6690142666155836
+SR-717,-2.4569285332311672,calibrated prediction,Vinorelbine,tubulin_destabilizer,True,True,0.10849209096747224,PubChem (median),-2.4569285332311672,-1.1742182211318475
+SR-717,-2.4569285332311672,calibrated prediction,Thiotepa,alkylator,True,True,0.0018,AqSolDB,-2.4569285332311672,-1.2275642666155837
+SR-717,-2.4569285332311672,calibrated prediction,Treosulfan,alkylator,True,True,-0.5219704283874373,PubChem (median),-2.4569285332311672,-1.4894494808093022
+SR-717,-2.4569285332311672,calibrated prediction,Cytarabine,antimetabolite,True,True,-0.744523388027704,PubChem (median),-2.4569285332311672,-1.6007259606294357
+SR-717,-2.4569285332311672,calibrated prediction,Floxuridine,antimetabolite,True,True,-0.7806173014329408,PubChem (median),-2.4569285332311672,-1.618772917332054
+SR-717,-2.4569285332311672,calibrated prediction,Cyclophosphamide,alkylator,True,True,-0.8147,AqSolDB,-2.4569285332311672,-1.6358142666155837
+SR-717,-2.4569285332311672,calibrated prediction,Streptozotocin,alkylator,True,True,-0.8985647386473302,PubChem (median),-2.4569285332311672,-1.6777466359392488
+SR-717,-2.4569285332311672,calibrated prediction,Pentostatin,antimetabolite,True,True,-0.9138850770046476,PubChem (median),-2.4569285332311672,-1.6854068051179074
+SR-717,-2.4569285332311672,calibrated prediction,Arsenic trioxide,differentiating,True,True,-1.0658673771497764,PubChem (median),-2.4569285332311672,-1.7613979551904717
+SR-717,-2.4569285332311672,calibrated prediction,5-Fluorouracil,antimetabolite,True,True,-1.0689,AqSolDB,-2.4569285332311672,-1.7629142666155837
+SR-717,-2.4569285332311672,calibrated prediction,Gemcitabine,antimetabolite,True,True,-1.071981021893757,PubChem (median),-2.4569285332311672,-1.7644547775624622
+SR-717,-2.4569285332311672,calibrated prediction,Mechlorethamine,alkylator,True,True,-1.1141,AqSolDB,-2.4569285332311672,-1.7855142666155837
+SR-717,-2.4569285332311672,calibrated prediction,Ifosfamide,alkylator,True,True,-1.2406973157931727,PubChem (median),-2.4569285332311672,-1.84881292451217
+SR-717,-2.4569285332311672,calibrated prediction,Azacitidine,antimetabolite,True,True,-1.3049727381777634,PubChem + ChEMBL (median),-2.4569285332311672,-1.8809506357044654
+SR-717,-2.4569285332311672,calibrated prediction,Nelarabine,antimetabolite,True,True,-1.3301377438170399,PubChem (median),-2.4569285332311672,-1.8935331385241034
+SR-717,-2.4569285332311672,calibrated prediction,Mitomycin C,dna_alkylator,True,True,-1.559103472111628,PubChem (median),-2.4569285332311672,-2.008016002671398
+SR-717,-2.4569285332311672,calibrated prediction,Temozolomide,alkylator,True,True,-1.5814285600602838,PubChem (median),-2.4569285332311672,-2.0191785466457253
+SR-717,-2.4569285332311672,calibrated prediction,Decitabine,antimetabolite,True,True,-1.617968175368655,PubChem (median),-2.4569285332311672,-2.037448354299911
+SR-717,-2.4569285332311672,calibrated prediction,Fludarabine,antimetabolite,True,True,-1.6444152720473317,calibrated prediction,-2.4569285332311672,-2.0506719026392495
+SR-717,-2.4569285332311672,calibrated prediction,Trifluridine,antimetabolite,True,True,-1.6461604026352896,PubChem (median),-2.4569285332311672,-2.0515444679332284
+SR-717,-2.4569285332311672,calibrated prediction,Cladribine,antimetabolite,True,True,-1.653122833915049,PubChem (median),-2.4569285332311672,-2.055025683573108
+SR-717,-2.4569285332311672,calibrated prediction,Panobinostat,targeted,False,True,-1.6989700043360187,ChEMBL (median),-2.4569285332311672,-2.077949268783593
+SR-717,-2.4569285332311672,calibrated prediction,Carboplatin,platinum,True,True,-1.7148539344311489,calibrated prediction,-2.4569285332311672,-2.085891233831158
+SR-717,-2.4569285332311672,calibrated prediction,Carmustine,alkylator,True,True,-1.7285,AqSolDB,-2.4569285332311672,-2.092714266615584
+SR-717,-2.4569285332311672,calibrated prediction,Clofarabine,antimetabolite,True,True,-1.7931087617268675,PubChem (median),-2.4569285332311672,-2.1250186474790174
+SR-717,-2.4569285332311672,calibrated prediction,Mitoxantrone,anthracenedione,True,True,-1.8388,AqSolDB,-2.4569285332311672,-2.1478642666155836
+SR-717,-2.4569285332311672,calibrated prediction,Bortezomib,proteasome,False,True,-2.0048246283213027,PubChem (median),-2.4569285332311672,-2.230876580776235
+SR-717,-2.4569285332311672,calibrated prediction,Oxaliplatin,platinum,True,True,-2.0571421827657477,calibrated prediction,-2.4569285332311672,-2.2570353579984577
+SR-717,-2.4569285332311672,calibrated prediction,Lobaplatin,platinum,True,True,-2.0640767489213525,calibrated prediction,-2.4569285332311672,-2.26050264107626
+SR-717,-2.4569285332311672,calibrated prediction,Daunorubicin,anthracycline,True,True,-2.0850494716509598,PubChem (median),-2.4569285332311672,-2.2709890024410635
+SR-717,-2.4569285332311672,calibrated prediction,Capecitabine,antimetabolite,True,True,-2.1508099689900453,PubChem (median),-2.4569285332311672,-2.3038692511106063
+SR-717,-2.4569285332311672,calibrated prediction,Busulfan,alkylator,True,True,-2.27,AqSolDB,-2.4569285332311672,-2.3634642666155834
+SR-717,-2.4569285332311672,calibrated prediction,Cisplatin,platinum,True,True,-2.2776854877171884,calibrated prediction,-2.4569285332311672,-2.367307010474178
+SR-717,-2.4569285332311672,calibrated prediction,Uramustine,alkylator,False,True,-2.2810006371743663,PubChem (median),-2.4569285332311672,-2.3689645852027668
+SR-717,-2.4569285332311672,calibrated prediction,Ixazomib,proteasome,False,True,-2.407676244293019,calibrated prediction,-2.4569285332311672,-2.432302388762093
+SR-717,-2.4569285332311672,calibrated prediction,Doxorubicin,anthracycline,True,True,-2.434189529045997,PubChem + ChEMBL (median),-2.4569285332311672,-2.445559031138582
+SR-717,-2.4569285332311672,calibrated prediction,Tretinoin,differentiating,False,True,-2.477760644354878,PubChem (median),-2.477760644354878,-2.4673445887930225
+SR-717,-2.4569285332311672,calibrated prediction,Nedaplatin,platinum,True,True,-2.5206481405521592,calibrated prediction,-2.5206481405521592,-2.4887883368916635
+SR-717,-2.4569285332311672,calibrated prediction,Duvelisib,targeted,False,True,-2.6200027258917875,PubChem (median),-2.6200027258917875,-2.538465629561477
+SR-717,-2.4569285332311672,calibrated prediction,Topotecan,topoisomerase_I,True,True,-2.6247491495924082,PubChem + ChEMBL (median),-2.6247491495924082,-2.5408388414117877
+SR-717,-2.4569285332311672,calibrated prediction,Niraparib,targeted,False,True,-2.660589045460454,ChEMBL (median),-2.660589045460454,-2.5587587893458106
+SR-717,-2.4569285332311672,calibrated prediction,Epirubicin,anthracycline,True,True,-2.6633375174038534,PubChem (median),-2.6633375174038534,-2.5601330253175103
+SR-717,-2.4569285332311672,calibrated prediction,Thalidomide,imid,False,True,-2.6758,AqSolDB,-2.6758,-2.566364266615584
+SR-717,-2.4569285332311672,calibrated prediction,Melphalan,alkylator,True,True,-2.7076501308187773,PubChem (median),-2.7076501308187773,-2.5822893320249722
+SR-717,-2.4569285332311672,calibrated prediction,Lenalidomide,imid,False,True,-2.7147738879334544,PubChem + ChEMBL (median),-2.7147738879334544,-2.5858512105823106
+SR-717,-2.4569285332311672,calibrated prediction,Gilteritinib,targeted,False,True,-2.742508322626412,PubChem (median),-2.742508322626412,-2.5997184279287895
+SR-717,-2.4569285332311672,calibrated prediction,Midostaurin,targeted,False,True,-2.7563690605491376,PubChem (median),-2.7563690605491376,-2.6066487968901524
+SR-717,-2.4569285332311672,calibrated prediction,Dacarbazine,alkylator,True,True,-2.7605173845486712,PubChem (median),-2.7605173845486712,-2.6087229588899192
+SR-717,-2.4569285332311672,calibrated prediction,Copanlisib,targeted,False,True,-2.7618332894281696,calibrated prediction,-2.7618332894281696,-2.6093809113296684
+SR-717,-2.4569285332311672,calibrated prediction,Ivosidenib,targeted,False,True,-2.7656462062689844,PubChem (median),-2.7656462062689844,-2.611287369750076
+SR-717,-2.4569285332311672,calibrated prediction,Rucaparib,targeted,False,True,-2.789860239576446,ChEMBL (median),-2.789860239576446,-2.6233943864038065
+SR-717,-2.4569285332311672,calibrated prediction,Idarubicin,anthracycline,True,True,-2.8091757847460084,PubChem (median),-2.8091757847460084,-2.633052158988588
+SR-717,-2.4569285332311672,calibrated prediction,Procarbazine,alkylator,True,True,-2.864991844569774,PubChem (median),-2.864991844569774,-2.6609601889004706
+SR-717,-2.4569285332311672,calibrated prediction,Belotecan,topoisomerase_I,True,True,-2.8980861757189396,calibrated prediction,-2.8980861757189396,-2.677507354475053
+SR-717,-2.4569285332311672,calibrated prediction,6-Mercaptopurine,antimetabolite,True,True,-2.95,AqSolDB,-2.95,-2.7034642666155837
+SR-717,-2.4569285332311672,calibrated prediction,Adagrasib,targeted,False,True,-3.0267820668301635,ChEMBL (median),-3.0267820668301635,-2.7418553000306654
+SR-717,-2.4569285332311672,calibrated prediction,Encorafenib,targeted,False,True,-3.0298965892259657,calibrated prediction,-3.0298965892259657,-2.7434125612285665
+SR-717,-2.4569285332311672,calibrated prediction,Methotrexate,antimetabolite,True,True,-3.034067743253984,PubChem + ChEMBL (median),-3.034067743253984,-2.7454981382425756
+SR-717,-2.4569285332311672,calibrated prediction,Brigatinib,targeted,False,True,-3.0816570307990023,ChEMBL (median),-3.0816570307990023,-2.7692927820150848
+SR-717,-2.4569285332311672,calibrated prediction,Pralatrexate,antimetabolite,True,True,-3.101673125810609,calibrated prediction,-3.101673125810609,-2.779300829520888
+SR-717,-2.4569285332311672,calibrated prediction,Idelalisib,targeted,False,True,-3.1184999464315313,PubChem (median),-3.1184999464315313,-2.7877142398313492
+SR-717,-2.4569285332311672,calibrated prediction,Dactinomycin,rna_inhibitor,True,True,-3.147250276382323,PubChem (median),-3.147250276382323,-2.802089404806745
+SR-717,-2.4569285332311672,calibrated prediction,Prednisolone,steroid,True,True,-3.1784471289,AqSolDB,-3.1784471289,-2.8176878310655837
+SR-717,-2.4569285332311672,calibrated prediction,Pemetrexed,antimetabolite,True,True,-3.2074056513114786,calibrated prediction,-3.2074056513114786,-2.832167092271323
+SR-717,-2.4569285332311672,calibrated prediction,Anastrozole,hormonal,False,True,-3.207835890354202,PubChem (median),-3.207835890354202,-2.8323822117926847
+SR-717,-2.4569285332311672,calibrated prediction,Belinostat,targeted,False,True,-3.2455431076945054,ChEMBL (median),-3.2455431076945054,-2.8512358204628363
+SR-717,-2.4569285332311672,calibrated prediction,Carfilzomib,proteasome,False,True,-3.283831483755468,calibrated prediction,-3.283831483755468,-2.8703800084933175
+SR-717,-2.4569285332311672,calibrated prediction,Romidepsin,targeted,False,True,-3.2849394472794886,calibrated prediction,-3.2849394472794886,-2.870933990255328
+SR-717,-2.4569285332311672,calibrated prediction,Abemaciclib,targeted,False,True,-3.2960227025268516,calibrated prediction,-3.2960227025268516,-2.8764756178790094
+SR-717,-2.4569285332311672,calibrated prediction,Sotorasib,targeted,False,True,-3.3080348972326394,ChEMBL (median),-3.3080348972326394,-2.8824817152319033
+SR-717,-2.4569285332311672,calibrated prediction,6-Thioguanine,antimetabolite,True,True,-3.31,AqSolDB,-3.31,-2.883464266615584
+SR-717,-2.4569285332311672,calibrated prediction,Vorinostat,targeted,False,True,-3.312084196858878,PubChem + ChEMBL (median),-3.312084196858878,-2.8845063650450227
+SR-717,-2.4569285332311672,calibrated prediction,Altretamine,alkylator,True,True,-3.3638,AqSolDB,-3.3638,-2.9103642666155833
+SR-717,-2.4569285332311672,calibrated prediction,Lomustine,alkylator,True,True,-3.37,AqSolDB,-3.37,-2.9134642666155837
+SR-717,-2.4569285332311672,calibrated prediction,Chlorambucil,alkylator,True,True,-3.4,AqSolDB,-3.4,-2.928464266615584
+SR-717,-2.4569285332311672,calibrated prediction,Sunitinib,targeted,False,True,-3.4885797090382185,PubChem + ChEMBL (median),-3.4885797090382185,-2.9727541211346926
+SR-717,-2.4569285332311672,calibrated prediction,Methylprednisolone,steroid,True,True,-3.4942,AqSolDB,-3.4942,-2.9755642666155837
+SR-717,-2.4569285332311672,calibrated prediction,Pacritinib,targeted,False,True,-3.498392349703009,ChEMBL (median),-3.498392349703009,-2.977660441467088
+SR-717,-2.4569285332311672,calibrated prediction,Prednisone,steroid,True,True,-3.509086220060663,PubChem (median),-3.509086220060663,-2.983007376645915
+SR-717,-2.4569285332311672,calibrated prediction,Ixabepilone,tubulin_stabilizer,True,True,-3.514477826460611,calibrated prediction,-3.514477826460611,-2.9857031798458893
+SR-717,-2.4569285332311672,calibrated prediction,Binimetinib,targeted,False,True,-3.5421980714918453,calibrated prediction,-3.5421980714918453,-2.9995633023615063
+SR-717,-2.4569285332311672,calibrated prediction,Letrozole,hormonal,False,True,-3.5527702144556295,PubChem (median),-3.5527702144556295,-3.004849373843398
+SR-717,-2.4569285332311672,calibrated prediction,Lorlatinib,targeted,False,True,-3.5540451482494517,calibrated prediction,-3.5540451482494517,-3.0054868407403097
+SR-717,-2.4569285332311672,calibrated prediction,Crizotinib,targeted,False,True,-3.5900668766687054,ChEMBL (median),-3.5900668766687054,-3.0234977049499365
+SR-717,-2.4569285332311672,calibrated prediction,Olaparib,targeted,False,True,-3.6213452459771167,ChEMBL (median),-3.6213452459771167,-3.039136889604142
+SR-717,-2.4569285332311672,calibrated prediction,Dexamethasone,steroid,True,True,-3.6444,AqSolDB,-3.6444,-3.0506642666155837
+SR-717,-2.4569285332311672,calibrated prediction,Etoposide,topoisomerase_II,True,True,-3.7053342295916214,PubChem + ChEMBL (median),-3.7053342295916214,-3.081131381411394
+SR-717,-2.4569285332311672,calibrated prediction,Osimertinib,targeted,False,True,-3.7313897201696946,ChEMBL (median),-3.7313897201696946,-3.094159126700431
+SR-717,-2.4569285332311672,calibrated prediction,Nilutamide,hormonal,False,True,-3.8023946636253134,PubChem + ChEMBL (median),-3.8023946636253134,-3.1296615984282403
+SR-717,-2.4569285332311672,calibrated prediction,Ribociclib,targeted,False,True,-3.8318577814469688,ChEMBL (median),-3.8318577814469688,-3.144393157339068
+SR-717,-2.4569285332311672,calibrated prediction,Chidamide,targeted,False,True,-3.8352963754560103,calibrated prediction,-3.8352963754560103,-3.146112454343589
+SR-717,-2.4569285332311672,calibrated prediction,Ruxolitinib,targeted,False,True,-3.8401262694502156,calibrated prediction,-3.8401262694502156,-3.1485274013406914
+SR-717,-2.4569285332311672,calibrated prediction,Dacomitinib,targeted,False,True,-3.9197704464844847,PubChem + ChEMBL (median),-3.9197704464844847,-3.188349489857826
+SR-717,-2.4569285332311672,calibrated prediction,Eribulin,tubulin_destabilizer,True,True,-3.9449917630145497,calibrated prediction,-3.9449917630145497,-3.2009601481228582
+SR-717,-2.4569285332311672,calibrated prediction,Rubitecan,topoisomerase_I,True,True,-3.9520424107330068,calibrated prediction,-3.9520424107330068,-3.204485471982087
+SR-717,-2.4569285332311672,calibrated prediction,Palbociclib,targeted,False,True,-3.9784407900395116,calibrated prediction,-3.9784407900395116,-3.2176846616353396
+SR-717,-2.4569285332311672,calibrated prediction,Afatinib,targeted,False,True,-3.9811565178732344,ChEMBL (median),-3.9811565178732344,-3.219042525552201
+SR-717,-2.4569285332311672,calibrated prediction,Vindesine,tubulin_destabilizer,True,True,-4.032239321270649,PubChem (median),-4.032239321270649,-3.244583927250908
+SR-717,-2.4569285332311672,calibrated prediction,Trametinib,targeted,False,True,-4.03244186971908,PubChem + ChEMBL (median),-4.03244186971908,-3.2446852014751237
+SR-717,-2.4569285332311672,calibrated prediction,Vemurafenib,targeted,False,True,-4.039619922136681,PubChem + ChEMBL (median),-4.039619922136681,-3.248274227683924
+SR-717,-2.4569285332311672,calibrated prediction,Zanubrutinib,targeted,False,True,-4.098709253170011,calibrated prediction,-4.098709253170011,-3.277818893200589
+SR-717,-2.4569285332311672,calibrated prediction,Pomalidomide,imid,False,True,-4.107905397309519,PubChem + ChEMBL (median),-4.107905397309519,-3.282416965270343
+SR-717,-2.4569285332311672,calibrated prediction,Flutamide,hormonal,False,True,-4.142392610753461,PubChem + ChEMBL (median),-4.142392610753461,-3.299660571992314
+SR-717,-2.4569285332311672,calibrated prediction,Cobimetinib,targeted,False,True,-4.1696434543113945,calibrated prediction,-4.1696434543113945,-3.313285993771281
+SR-717,-2.4569285332311672,calibrated prediction,Vinblastine,tubulin_destabilizer,True,True,-4.188919590202326,calibrated prediction,-4.188919590202326,-3.322924061716747
+SR-717,-2.4569285332311672,calibrated prediction,Alpelisib,targeted,False,True,-4.275724130399211,ChEMBL (median),-4.275724130399211,-3.366326331815189
+SR-717,-2.4569285332311672,calibrated prediction,Diethylstilbestrol,hormonal,False,True,-4.3495,AqSolDB,-4.3495,-3.4032142666155836
+SR-717,-2.4569285332311672,calibrated prediction,Talazoparib,targeted,False,True,-4.349743633744951,ChEMBL (median),-4.349743633744951,-3.403336083488059
+SR-717,-2.4569285332311672,calibrated prediction,Dabrafenib,targeted,False,True,-4.383501973601101,calibrated prediction,-4.383501973601101,-3.420215253416134
+SR-717,-2.4569285332311672,calibrated prediction,Medroxyprogesterone,hormonal,False,True,-4.385011033918179,calibrated prediction,-4.385011033918179,-3.420969783574673
+SR-717,-2.4569285332311672,calibrated prediction,Megestrol,hormonal,False,True,-4.431411239883799,calibrated prediction,-4.431411239883799,-3.444169886557483
+SR-717,-2.4569285332311672,calibrated prediction,Lenvatinib,targeted,False,True,-4.433270475559916,calibrated prediction,-4.433270475559916,-3.4450995043955417
+SR-717,-2.4569285332311672,calibrated prediction,Vincristine,tubulin_destabilizer,True,True,-4.439317953888622,PubChem (median),-4.439317953888622,-3.4481232435598947
+SR-717,-2.4569285332311672,calibrated prediction,Gimatecan,topoisomerase_I,True,True,-4.496023058302221,calibrated prediction,-4.496023058302221,-3.476475795766694
+SR-717,-2.4569285332311672,calibrated prediction,Imatinib,targeted,False,True,-4.520948558664446,PubChem + ChEMBL (median),-4.520948558664446,-3.4889385459478066
+SR-717,-2.4569285332311672,calibrated prediction,Tirabrutinib,targeted,False,True,-4.546394894787294,calibrated prediction,-4.546394894787294,-3.5016617140092308
+SR-717,-2.4569285332311672,calibrated prediction,Acalabrutinib,targeted,False,True,-4.553095849814332,calibrated prediction,-4.553095849814332,-3.5050121915227495
+SR-717,-2.4569285332311672,calibrated prediction,Dasatinib,targeted,False,True,-4.5812249812023795,PubChem (median),-4.5812249812023795,-3.5190767572167734
+SR-717,-2.4569285332311672,calibrated prediction,Darolutamide,hormonal,False,True,-4.611543547299734,ChEMBL (median),-4.611543547299734,-3.5342360402654505
+SR-717,-2.4569285332311672,calibrated prediction,Ceritinib,targeted,False,True,-4.619788758288394,ChEMBL (median),-4.619788758288394,-3.5383586457597804
+SR-717,-2.4569285332311672,calibrated prediction,Exemestane,hormonal,False,True,-4.6374721476890475,PubChem (median),-4.6374721476890475,-3.5472003404601073
+SR-717,-2.4569285332311672,calibrated prediction,Ibrutinib,targeted,False,True,-4.64395281408114,ChEMBL (median),-4.64395281408114,-3.5504406736561536
+SR-717,-2.4569285332311672,calibrated prediction,Abiraterone,hormonal,False,True,-4.659580371468728,calibrated prediction,-4.659580371468728,-3.5582544523499475
+SR-717,-2.4569285332311672,calibrated prediction,Bicalutamide,hormonal,False,True,-4.666303095903638,PubChem (median),-4.666303095903638,-3.5616158145674026
+SR-717,-2.4569285332311672,calibrated prediction,Everolimus,targeted,False,True,-4.6866813539422125,calibrated prediction,-4.6866813539422125,-3.57180494358669
+SR-717,-2.4569285332311672,calibrated prediction,Erlotinib,targeted,False,True,-4.698970004336019,PubChem + ChEMBL (median),-4.698970004336019,-3.577949268783593
+SR-717,-2.4569285332311672,calibrated prediction,Bleomycin,dna_cleaver,True,True,-4.7006840825803335,PubChem (median),-4.7006840825803335,-3.5788063079057504
+SR-717,-2.4569285332311672,calibrated prediction,Cabazitaxel,tubulin_stabilizer,True,True,-4.713165808974464,calibrated prediction,-4.713165808974464,-3.585047171102816
+SR-717,-2.4569285332311672,calibrated prediction,Enasidenib,targeted,False,True,-4.741480700514778,calibrated prediction,-4.741480700514778,-3.5992046168729726
+SR-717,-2.4569285332311672,calibrated prediction,Fulvestrant,hormonal,False,True,-4.954677021213342,ChEMBL (median),-4.954677021213342,-3.705802777222255
+SR-717,-2.4569285332311672,calibrated prediction,Gefitinib,targeted,False,True,-5.045757490560675,PubChem + ChEMBL (median),-5.045757490560675,-3.751343011895921
+SR-717,-2.4569285332311672,calibrated prediction,Teniposide,topoisomerase_II,True,True,-5.046489873432096,PubChem (median),-5.046489873432096,-3.7517092033316315
+SR-717,-2.4569285332311672,calibrated prediction,Apalutamide,hormonal,False,True,-5.1009522379356245,calibrated prediction,-5.1009522379356245,-3.778940385583396
+SR-717,-2.4569285332311672,calibrated prediction,Docetaxel,tubulin_stabilizer,True,True,-5.116889744663091,PubChem + ChEMBL (median),-5.116889744663091,-3.786909138947129
+SR-717,-2.4569285332311672,calibrated prediction,Enzalutamide,hormonal,False,True,-5.117747462254583,calibrated prediction,-5.117747462254583,-3.787337997742875
+SR-717,-2.4569285332311672,calibrated prediction,Fedratinib,targeted,False,True,-5.117843623501481,PubChem (median),-5.117843623501481,-3.7873860783663242
+SR-717,-2.4569285332311672,calibrated prediction,Quizartinib,targeted,False,True,-5.16827471771362,calibrated prediction,-5.16827471771362,-3.812601625472394
+SR-717,-2.4569285332311672,calibrated prediction,Alectinib,targeted,False,True,-5.206463138553849,calibrated prediction,-5.206463138553849,-3.831695835892508
+SR-717,-2.4569285332311672,calibrated prediction,Pazopanib,targeted,False,True,-5.259637310505756,ChEMBL (median),-5.259637310505756,-3.8582829218684616
+SR-717,-2.4569285332311672,calibrated prediction,Cabozantinib,targeted,False,True,-5.2839966563652006,ChEMBL (median),-5.2839966563652006,-3.870462594798184
+SR-717,-2.4569285332311672,calibrated prediction,Regorafenib,targeted,False,True,-5.355751268395936,calibrated prediction,-5.355751268395936,-3.9063399008135518
+SR-717,-2.4569285332311672,calibrated prediction,Lapatinib,targeted,False,True,-5.3872161432802645,PubChem + ChEMBL (median),-5.3872161432802645,-3.922072338255716
+SR-717,-2.4569285332311672,calibrated prediction,Venetoclax,targeted,False,True,-5.617021981805384,ChEMBL (median),-5.617021981805384,-4.036975257518275
+SR-717,-2.4569285332311672,calibrated prediction,Temsirolimus,targeted,False,True,-5.641897102119264,PubChem (median),-5.641897102119264,-4.049412817675216
+SR-717,-2.4569285332311672,calibrated prediction,Nilotinib,targeted,False,True,-5.689649273235806,PubChem + ChEMBL (median),-5.689649273235806,-4.073288903233486
+SR-717,-2.4569285332311672,calibrated prediction,Sirolimus,targeted,False,True,-5.72298893807697,PubChem + ChEMBL (median),-5.72298893807697,-4.0899587356540685
+SR-717,-2.4569285332311672,calibrated prediction,Toremifene,hormonal,False,True,-5.996769563887706,PubChem (median),-5.996769563887706,-4.226849048559437
+SR-717,-2.4569285332311672,calibrated prediction,Estramustine,alkylator,True,True,-6.058397428156429,PubChem (median),-6.058397428156429,-4.257662980693798
+SR-717,-2.4569285332311672,calibrated prediction,Axitinib,targeted,False,True,-6.293563512239231,PubChem + ChEMBL (median),-6.293563512239231,-4.375246022735199
+SR-717,-2.4569285332311672,calibrated prediction,Paclitaxel,tubulin_stabilizer,True,True,-6.329356176951977,PubChem + ChEMBL (median),-6.329356176951977,-4.393142355091572
+SR-717,-2.4569285332311672,calibrated prediction,Bexarotene,retinoid,False,True,-6.3689990671211065,PubChem (median),-6.3689990671211065,-4.412963800176136
+SR-717,-2.4569285332311672,calibrated prediction,Mitotane,alkylator,True,True,-6.5052,AqSolDB,-6.5052,-4.481064266615584
+SR-717,-2.4569285332311672,calibrated prediction,Sorafenib,targeted,False,True,-6.6672950838,AqSolDB,-6.6672950838,-4.562111808515583
+SR-717,-2.4569285332311672,calibrated prediction,Tamoxifen,hormonal,False,True,-8.49,AqSolDB,-8.49,-5.473464266615584
+SR-717,-2.4569285332311672,calibrated prediction,Valrubicin,anthracycline,False,True,-9.328049649401322,PubChem (median),-9.328049649401322,-5.892489091316245
+STING agonist-1,-4.950305720518818,calibrated prediction,Hydroxyurea,antimetabolite,True,True,1.1189,AqSolDB,-4.950305720518818,-1.915702860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Vinorelbine,tubulin_destabilizer,True,True,0.10849209096747224,PubChem (median),-4.950305720518818,-2.420906814775673
+STING agonist-1,-4.950305720518818,calibrated prediction,Thiotepa,alkylator,True,True,0.0018,AqSolDB,-4.950305720518818,-2.474252860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Treosulfan,alkylator,True,True,-0.5219704283874373,PubChem (median),-4.950305720518818,-2.7361380744531276
+STING agonist-1,-4.950305720518818,calibrated prediction,Cytarabine,antimetabolite,True,True,-0.744523388027704,PubChem (median),-4.950305720518818,-2.847414554273261
+STING agonist-1,-4.950305720518818,calibrated prediction,Floxuridine,antimetabolite,True,True,-0.7806173014329408,PubChem (median),-4.950305720518818,-2.8654615109758796
+STING agonist-1,-4.950305720518818,calibrated prediction,Cyclophosphamide,alkylator,True,True,-0.8147,AqSolDB,-4.950305720518818,-2.882502860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Streptozotocin,alkylator,True,True,-0.8985647386473302,PubChem (median),-4.950305720518818,-2.9244352295830742
+STING agonist-1,-4.950305720518818,calibrated prediction,Pentostatin,antimetabolite,True,True,-0.9138850770046476,PubChem (median),-4.950305720518818,-2.932095398761733
+STING agonist-1,-4.950305720518818,calibrated prediction,Arsenic trioxide,differentiating,True,True,-1.0658673771497764,PubChem (median),-4.950305720518818,-3.008086548834297
+STING agonist-1,-4.950305720518818,calibrated prediction,5-Fluorouracil,antimetabolite,True,True,-1.0689,AqSolDB,-4.950305720518818,-3.009602860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Gemcitabine,antimetabolite,True,True,-1.071981021893757,PubChem (median),-4.950305720518818,-3.0111433712062876
+STING agonist-1,-4.950305720518818,calibrated prediction,Mechlorethamine,alkylator,True,True,-1.1141,AqSolDB,-4.950305720518818,-3.0322028602594093
+STING agonist-1,-4.950305720518818,calibrated prediction,Ifosfamide,alkylator,True,True,-1.2406973157931727,PubChem (median),-4.950305720518818,-3.0955015181559955
+STING agonist-1,-4.950305720518818,calibrated prediction,Azacitidine,antimetabolite,True,True,-1.3049727381777634,PubChem + ChEMBL (median),-4.950305720518818,-3.127639229348291
+STING agonist-1,-4.950305720518818,calibrated prediction,Nelarabine,antimetabolite,True,True,-1.3301377438170399,PubChem (median),-4.950305720518818,-3.140221732167929
+STING agonist-1,-4.950305720518818,calibrated prediction,Mitomycin C,dna_alkylator,True,True,-1.559103472111628,PubChem (median),-4.950305720518818,-3.2547045963152232
+STING agonist-1,-4.950305720518818,calibrated prediction,Temozolomide,alkylator,True,True,-1.5814285600602838,PubChem (median),-4.950305720518818,-3.2658671402895507
+STING agonist-1,-4.950305720518818,calibrated prediction,Decitabine,antimetabolite,True,True,-1.617968175368655,PubChem (median),-4.950305720518818,-3.2841369479437366
+STING agonist-1,-4.950305720518818,calibrated prediction,Fludarabine,antimetabolite,True,True,-1.6444152720473317,calibrated prediction,-4.950305720518818,-3.297360496283075
+STING agonist-1,-4.950305720518818,calibrated prediction,Trifluridine,antimetabolite,True,True,-1.6461604026352896,PubChem (median),-4.950305720518818,-3.298233061577054
+STING agonist-1,-4.950305720518818,calibrated prediction,Cladribine,antimetabolite,True,True,-1.653122833915049,PubChem (median),-4.950305720518818,-3.3017142772169334
+STING agonist-1,-4.950305720518818,calibrated prediction,Panobinostat,targeted,False,True,-1.6989700043360187,ChEMBL (median),-4.950305720518818,-3.3246378624274184
+STING agonist-1,-4.950305720518818,calibrated prediction,Carboplatin,platinum,True,True,-1.7148539344311489,calibrated prediction,-4.950305720518818,-3.3325798274749836
+STING agonist-1,-4.950305720518818,calibrated prediction,Carmustine,alkylator,True,True,-1.7285,AqSolDB,-4.950305720518818,-3.3394028602594092
+STING agonist-1,-4.950305720518818,calibrated prediction,Clofarabine,antimetabolite,True,True,-1.7931087617268675,PubChem (median),-4.950305720518818,-3.371707241122843
+STING agonist-1,-4.950305720518818,calibrated prediction,Mitoxantrone,anthracenedione,True,True,-1.8388,AqSolDB,-4.950305720518818,-3.394552860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Bortezomib,proteasome,False,True,-2.0048246283213027,PubChem (median),-4.950305720518818,-3.4775651744200604
+STING agonist-1,-4.950305720518818,calibrated prediction,Oxaliplatin,platinum,True,True,-2.0571421827657477,calibrated prediction,-4.950305720518818,-3.503723951642283
+STING agonist-1,-4.950305720518818,calibrated prediction,Lobaplatin,platinum,True,True,-2.0640767489213525,calibrated prediction,-4.950305720518818,-3.5071912347200853
+STING agonist-1,-4.950305720518818,calibrated prediction,Daunorubicin,anthracycline,True,True,-2.0850494716509598,PubChem (median),-4.950305720518818,-3.517677596084889
+STING agonist-1,-4.950305720518818,calibrated prediction,Capecitabine,antimetabolite,True,True,-2.1508099689900453,PubChem (median),-4.950305720518818,-3.5505578447544317
+STING agonist-1,-4.950305720518818,calibrated prediction,Busulfan,alkylator,True,True,-2.27,AqSolDB,-4.950305720518818,-3.610152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Cisplatin,platinum,True,True,-2.2776854877171884,calibrated prediction,-4.950305720518818,-3.6139956041180032
+STING agonist-1,-4.950305720518818,calibrated prediction,Uramustine,alkylator,False,True,-2.2810006371743663,PubChem (median),-4.950305720518818,-3.615653178846592
+STING agonist-1,-4.950305720518818,calibrated prediction,Ixazomib,proteasome,False,True,-2.407676244293019,calibrated prediction,-4.950305720518818,-3.6789909824059186
+STING agonist-1,-4.950305720518818,calibrated prediction,Doxorubicin,anthracycline,True,True,-2.434189529045997,PubChem + ChEMBL (median),-4.950305720518818,-3.6922476247824076
+STING agonist-1,-4.950305720518818,calibrated prediction,Tretinoin,differentiating,False,True,-2.477760644354878,PubChem (median),-4.950305720518818,-3.714033182436848
+STING agonist-1,-4.950305720518818,calibrated prediction,Nedaplatin,platinum,True,True,-2.5206481405521592,calibrated prediction,-4.950305720518818,-3.735476930535489
+STING agonist-1,-4.950305720518818,calibrated prediction,Duvelisib,targeted,False,True,-2.6200027258917875,PubChem (median),-4.950305720518818,-3.7851542232053026
+STING agonist-1,-4.950305720518818,calibrated prediction,Topotecan,topoisomerase_I,True,True,-2.6247491495924082,PubChem + ChEMBL (median),-4.950305720518818,-3.787527435055613
+STING agonist-1,-4.950305720518818,calibrated prediction,Niraparib,targeted,False,True,-2.660589045460454,ChEMBL (median),-4.950305720518818,-3.805447382989636
+STING agonist-1,-4.950305720518818,calibrated prediction,Epirubicin,anthracycline,True,True,-2.6633375174038534,PubChem (median),-4.950305720518818,-3.8068216189613358
+STING agonist-1,-4.950305720518818,calibrated prediction,Thalidomide,imid,False,True,-2.6758,AqSolDB,-4.950305720518818,-3.8130528602594094
+STING agonist-1,-4.950305720518818,calibrated prediction,Melphalan,alkylator,True,True,-2.7076501308187773,PubChem (median),-4.950305720518818,-3.8289779256687977
+STING agonist-1,-4.950305720518818,calibrated prediction,Lenalidomide,imid,False,True,-2.7147738879334544,PubChem + ChEMBL (median),-4.950305720518818,-3.832539804226136
+STING agonist-1,-4.950305720518818,calibrated prediction,Gilteritinib,targeted,False,True,-2.742508322626412,PubChem (median),-4.950305720518818,-3.846407021572615
+STING agonist-1,-4.950305720518818,calibrated prediction,Midostaurin,targeted,False,True,-2.7563690605491376,PubChem (median),-4.950305720518818,-3.853337390533978
+STING agonist-1,-4.950305720518818,calibrated prediction,Dacarbazine,alkylator,True,True,-2.7605173845486712,PubChem (median),-4.950305720518818,-3.8554115525337447
+STING agonist-1,-4.950305720518818,calibrated prediction,Copanlisib,targeted,False,True,-2.7618332894281696,calibrated prediction,-4.950305720518818,-3.856069504973494
+STING agonist-1,-4.950305720518818,calibrated prediction,Ivosidenib,targeted,False,True,-2.7656462062689844,PubChem (median),-4.950305720518818,-3.8579759633939013
+STING agonist-1,-4.950305720518818,calibrated prediction,Rucaparib,targeted,False,True,-2.789860239576446,ChEMBL (median),-4.950305720518818,-3.870082980047632
+STING agonist-1,-4.950305720518818,calibrated prediction,Idarubicin,anthracycline,True,True,-2.8091757847460084,PubChem (median),-4.950305720518818,-3.8797407526324132
+STING agonist-1,-4.950305720518818,calibrated prediction,Procarbazine,alkylator,True,True,-2.864991844569774,PubChem (median),-4.950305720518818,-3.907648782544296
+STING agonist-1,-4.950305720518818,calibrated prediction,Belotecan,topoisomerase_I,True,True,-2.8980861757189396,calibrated prediction,-4.950305720518818,-3.9241959481188786
+STING agonist-1,-4.950305720518818,calibrated prediction,6-Mercaptopurine,antimetabolite,True,True,-2.95,AqSolDB,-4.950305720518818,-3.950152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Adagrasib,targeted,False,True,-3.0267820668301635,ChEMBL (median),-4.950305720518818,-3.988543893674491
+STING agonist-1,-4.950305720518818,calibrated prediction,Encorafenib,targeted,False,True,-3.0298965892259657,calibrated prediction,-4.950305720518818,-3.990101154872392
+STING agonist-1,-4.950305720518818,calibrated prediction,Methotrexate,antimetabolite,True,True,-3.034067743253984,PubChem + ChEMBL (median),-4.950305720518818,-3.992186731886401
+STING agonist-1,-4.950305720518818,calibrated prediction,Brigatinib,targeted,False,True,-3.0816570307990023,ChEMBL (median),-4.950305720518818,-4.01598137565891
+STING agonist-1,-4.950305720518818,calibrated prediction,Pralatrexate,antimetabolite,True,True,-3.101673125810609,calibrated prediction,-4.950305720518818,-4.025989423164713
+STING agonist-1,-4.950305720518818,calibrated prediction,Idelalisib,targeted,False,True,-3.1184999464315313,PubChem (median),-4.950305720518818,-4.034402833475175
+STING agonist-1,-4.950305720518818,calibrated prediction,Dactinomycin,rna_inhibitor,True,True,-3.147250276382323,PubChem (median),-4.950305720518818,-4.0487779984505705
+STING agonist-1,-4.950305720518818,calibrated prediction,Prednisolone,steroid,True,True,-3.1784471289,AqSolDB,-4.950305720518818,-4.064376424709409
+STING agonist-1,-4.950305720518818,calibrated prediction,Pemetrexed,antimetabolite,True,True,-3.2074056513114786,calibrated prediction,-4.950305720518818,-4.078855685915149
+STING agonist-1,-4.950305720518818,calibrated prediction,Anastrozole,hormonal,False,True,-3.207835890354202,PubChem (median),-4.950305720518818,-4.07907080543651
+STING agonist-1,-4.950305720518818,calibrated prediction,Belinostat,targeted,False,True,-3.2455431076945054,ChEMBL (median),-4.950305720518818,-4.097924414106662
+STING agonist-1,-4.950305720518818,calibrated prediction,Carfilzomib,proteasome,False,True,-3.283831483755468,calibrated prediction,-4.950305720518818,-4.117068602137143
+STING agonist-1,-4.950305720518818,calibrated prediction,Romidepsin,targeted,False,True,-3.2849394472794886,calibrated prediction,-4.950305720518818,-4.117622583899154
+STING agonist-1,-4.950305720518818,calibrated prediction,Abemaciclib,targeted,False,True,-3.2960227025268516,calibrated prediction,-4.950305720518818,-4.123164211522835
+STING agonist-1,-4.950305720518818,calibrated prediction,Sotorasib,targeted,False,True,-3.3080348972326394,ChEMBL (median),-4.950305720518818,-4.129170308875729
+STING agonist-1,-4.950305720518818,calibrated prediction,6-Thioguanine,antimetabolite,True,True,-3.31,AqSolDB,-4.950305720518818,-4.130152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Vorinostat,targeted,False,True,-3.312084196858878,PubChem + ChEMBL (median),-4.950305720518818,-4.131194958688848
+STING agonist-1,-4.950305720518818,calibrated prediction,Altretamine,alkylator,True,True,-3.3638,AqSolDB,-4.950305720518818,-4.157052860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Lomustine,alkylator,True,True,-3.37,AqSolDB,-4.950305720518818,-4.160152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Chlorambucil,alkylator,True,True,-3.4,AqSolDB,-4.950305720518818,-4.175152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Sunitinib,targeted,False,True,-3.4885797090382185,PubChem + ChEMBL (median),-4.950305720518818,-4.219442714778518
+STING agonist-1,-4.950305720518818,calibrated prediction,Methylprednisolone,steroid,True,True,-3.4942,AqSolDB,-4.950305720518818,-4.22225286025941
+STING agonist-1,-4.950305720518818,calibrated prediction,Pacritinib,targeted,False,True,-3.498392349703009,ChEMBL (median),-4.950305720518818,-4.224349035110913
+STING agonist-1,-4.950305720518818,calibrated prediction,Prednisone,steroid,True,True,-3.509086220060663,PubChem (median),-4.950305720518818,-4.2296959702897405
+STING agonist-1,-4.950305720518818,calibrated prediction,Ixabepilone,tubulin_stabilizer,True,True,-3.514477826460611,calibrated prediction,-4.950305720518818,-4.232391773489715
+STING agonist-1,-4.950305720518818,calibrated prediction,Binimetinib,targeted,False,True,-3.5421980714918453,calibrated prediction,-4.950305720518818,-4.246251896005331
+STING agonist-1,-4.950305720518818,calibrated prediction,Letrozole,hormonal,False,True,-3.5527702144556295,PubChem (median),-4.950305720518818,-4.251537967487224
+STING agonist-1,-4.950305720518818,calibrated prediction,Lorlatinib,targeted,False,True,-3.5540451482494517,calibrated prediction,-4.950305720518818,-4.252175434384135
+STING agonist-1,-4.950305720518818,calibrated prediction,Crizotinib,targeted,False,True,-3.5900668766687054,ChEMBL (median),-4.950305720518818,-4.270186298593762
+STING agonist-1,-4.950305720518818,calibrated prediction,Olaparib,targeted,False,True,-3.6213452459771167,ChEMBL (median),-4.950305720518818,-4.285825483247967
+STING agonist-1,-4.950305720518818,calibrated prediction,Dexamethasone,steroid,True,True,-3.6444,AqSolDB,-4.950305720518818,-4.297352860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Etoposide,topoisomerase_II,True,True,-3.7053342295916214,PubChem + ChEMBL (median),-4.950305720518818,-4.3278199750552195
+STING agonist-1,-4.950305720518818,calibrated prediction,Osimertinib,targeted,False,True,-3.7313897201696946,ChEMBL (median),-4.950305720518818,-4.340847720344256
+STING agonist-1,-4.950305720518818,calibrated prediction,Nilutamide,hormonal,False,True,-3.8023946636253134,PubChem + ChEMBL (median),-4.950305720518818,-4.376350192072065
+STING agonist-1,-4.950305720518818,calibrated prediction,Ribociclib,targeted,False,True,-3.8318577814469688,ChEMBL (median),-4.950305720518818,-4.391081750982893
+STING agonist-1,-4.950305720518818,calibrated prediction,Chidamide,targeted,False,True,-3.8352963754560103,calibrated prediction,-4.950305720518818,-4.392801047987414
+STING agonist-1,-4.950305720518818,calibrated prediction,Ruxolitinib,targeted,False,True,-3.8401262694502156,calibrated prediction,-4.950305720518818,-4.395215994984516
+STING agonist-1,-4.950305720518818,calibrated prediction,Dacomitinib,targeted,False,True,-3.9197704464844847,PubChem + ChEMBL (median),-4.950305720518818,-4.435038083501651
+STING agonist-1,-4.950305720518818,calibrated prediction,Eribulin,tubulin_destabilizer,True,True,-3.9449917630145497,calibrated prediction,-4.950305720518818,-4.447648741766684
+STING agonist-1,-4.950305720518818,calibrated prediction,Rubitecan,topoisomerase_I,True,True,-3.9520424107330068,calibrated prediction,-4.950305720518818,-4.451174065625913
+STING agonist-1,-4.950305720518818,calibrated prediction,Palbociclib,targeted,False,True,-3.9784407900395116,calibrated prediction,-4.950305720518818,-4.464373255279165
+STING agonist-1,-4.950305720518818,calibrated prediction,Afatinib,targeted,False,True,-3.9811565178732344,ChEMBL (median),-4.950305720518818,-4.465731119196026
+STING agonist-1,-4.950305720518818,calibrated prediction,Vindesine,tubulin_destabilizer,True,True,-4.032239321270649,PubChem (median),-4.950305720518818,-4.491272520894734
+STING agonist-1,-4.950305720518818,calibrated prediction,Trametinib,targeted,False,True,-4.03244186971908,PubChem + ChEMBL (median),-4.950305720518818,-4.49137379511895
+STING agonist-1,-4.950305720518818,calibrated prediction,Vemurafenib,targeted,False,True,-4.039619922136681,PubChem + ChEMBL (median),-4.950305720518818,-4.49496282132775
+STING agonist-1,-4.950305720518818,calibrated prediction,Zanubrutinib,targeted,False,True,-4.098709253170011,calibrated prediction,-4.950305720518818,-4.524507486844414
+STING agonist-1,-4.950305720518818,calibrated prediction,Pomalidomide,imid,False,True,-4.107905397309519,PubChem + ChEMBL (median),-4.950305720518818,-4.529105558914169
+STING agonist-1,-4.950305720518818,calibrated prediction,Flutamide,hormonal,False,True,-4.142392610753461,PubChem + ChEMBL (median),-4.950305720518818,-4.54634916563614
+STING agonist-1,-4.950305720518818,calibrated prediction,Cobimetinib,targeted,False,True,-4.1696434543113945,calibrated prediction,-4.950305720518818,-4.559974587415106
+STING agonist-1,-4.950305720518818,calibrated prediction,Vinblastine,tubulin_destabilizer,True,True,-4.188919590202326,calibrated prediction,-4.950305720518818,-4.569612655360572
+STING agonist-1,-4.950305720518818,calibrated prediction,Alpelisib,targeted,False,True,-4.275724130399211,ChEMBL (median),-4.950305720518818,-4.613014925459014
+STING agonist-1,-4.950305720518818,calibrated prediction,Diethylstilbestrol,hormonal,False,True,-4.3495,AqSolDB,-4.950305720518818,-4.6499028602594095
+STING agonist-1,-4.950305720518818,calibrated prediction,Talazoparib,targeted,False,True,-4.349743633744951,ChEMBL (median),-4.950305720518818,-4.650024677131885
+STING agonist-1,-4.950305720518818,calibrated prediction,Dabrafenib,targeted,False,True,-4.383501973601101,calibrated prediction,-4.950305720518818,-4.6669038470599595
+STING agonist-1,-4.950305720518818,calibrated prediction,Medroxyprogesterone,hormonal,False,True,-4.385011033918179,calibrated prediction,-4.950305720518818,-4.6676583772184985
+STING agonist-1,-4.950305720518818,calibrated prediction,Megestrol,hormonal,False,True,-4.431411239883799,calibrated prediction,-4.950305720518818,-4.6908584802013085
+STING agonist-1,-4.950305720518818,calibrated prediction,Lenvatinib,targeted,False,True,-4.433270475559916,calibrated prediction,-4.950305720518818,-4.691788098039368
+STING agonist-1,-4.950305720518818,calibrated prediction,Vincristine,tubulin_destabilizer,True,True,-4.439317953888622,PubChem (median),-4.950305720518818,-4.69481183720372
+STING agonist-1,-4.950305720518818,calibrated prediction,Gimatecan,topoisomerase_I,True,True,-4.496023058302221,calibrated prediction,-4.950305720518818,-4.7231643894105195
+STING agonist-1,-4.950305720518818,calibrated prediction,Imatinib,targeted,False,True,-4.520948558664446,PubChem + ChEMBL (median),-4.950305720518818,-4.735627139591632
+STING agonist-1,-4.950305720518818,calibrated prediction,Tirabrutinib,targeted,False,True,-4.546394894787294,calibrated prediction,-4.950305720518818,-4.748350307653056
+STING agonist-1,-4.950305720518818,calibrated prediction,Acalabrutinib,targeted,False,True,-4.553095849814332,calibrated prediction,-4.950305720518818,-4.751700785166575
+STING agonist-1,-4.950305720518818,calibrated prediction,Dasatinib,targeted,False,True,-4.5812249812023795,PubChem (median),-4.950305720518818,-4.765765350860599
+STING agonist-1,-4.950305720518818,calibrated prediction,Darolutamide,hormonal,False,True,-4.611543547299734,ChEMBL (median),-4.950305720518818,-4.780924633909276
+STING agonist-1,-4.950305720518818,calibrated prediction,Ceritinib,targeted,False,True,-4.619788758288394,ChEMBL (median),-4.950305720518818,-4.785047239403606
+STING agonist-1,-4.950305720518818,calibrated prediction,Exemestane,hormonal,False,True,-4.6374721476890475,PubChem (median),-4.950305720518818,-4.793888934103933
+STING agonist-1,-4.950305720518818,calibrated prediction,Ibrutinib,targeted,False,True,-4.64395281408114,ChEMBL (median),-4.950305720518818,-4.7971292672999795
+STING agonist-1,-4.950305720518818,calibrated prediction,Abiraterone,hormonal,False,True,-4.659580371468728,calibrated prediction,-4.950305720518818,-4.804943045993773
+STING agonist-1,-4.950305720518818,calibrated prediction,Bicalutamide,hormonal,False,True,-4.666303095903638,PubChem (median),-4.950305720518818,-4.808304408211228
+STING agonist-1,-4.950305720518818,calibrated prediction,Everolimus,targeted,False,True,-4.6866813539422125,calibrated prediction,-4.950305720518818,-4.818493537230515
+STING agonist-1,-4.950305720518818,calibrated prediction,Erlotinib,targeted,False,True,-4.698970004336019,PubChem + ChEMBL (median),-4.950305720518818,-4.824637862427418
+STING agonist-1,-4.950305720518818,calibrated prediction,Bleomycin,dna_cleaver,True,True,-4.7006840825803335,PubChem (median),-4.950305720518818,-4.825494901549575
+STING agonist-1,-4.950305720518818,calibrated prediction,Cabazitaxel,tubulin_stabilizer,True,True,-4.713165808974464,calibrated prediction,-4.950305720518818,-4.831735764746641
+STING agonist-1,-4.950305720518818,calibrated prediction,Enasidenib,targeted,False,True,-4.741480700514778,calibrated prediction,-4.950305720518818,-4.845893210516798
+STING agonist-1,-4.950305720518818,calibrated prediction,Fulvestrant,hormonal,False,True,-4.954677021213342,ChEMBL (median),-4.954677021213342,-4.95249137086608
+STING agonist-1,-4.950305720518818,calibrated prediction,Gefitinib,targeted,False,True,-5.045757490560675,PubChem + ChEMBL (median),-5.045757490560675,-4.9980316055397465
+STING agonist-1,-4.950305720518818,calibrated prediction,Teniposide,topoisomerase_II,True,True,-5.046489873432096,PubChem (median),-5.046489873432096,-4.998397796975457
+STING agonist-1,-4.950305720518818,calibrated prediction,Apalutamide,hormonal,False,True,-5.1009522379356245,calibrated prediction,-5.1009522379356245,-5.025628979227221
+STING agonist-1,-4.950305720518818,calibrated prediction,Docetaxel,tubulin_stabilizer,True,True,-5.116889744663091,PubChem + ChEMBL (median),-5.116889744663091,-5.033597732590954
+STING agonist-1,-4.950305720518818,calibrated prediction,Enzalutamide,hormonal,False,True,-5.117747462254583,calibrated prediction,-5.117747462254583,-5.0340265913867
+STING agonist-1,-4.950305720518818,calibrated prediction,Fedratinib,targeted,False,True,-5.117843623501481,PubChem (median),-5.117843623501481,-5.034074672010149
+STING agonist-1,-4.950305720518818,calibrated prediction,Quizartinib,targeted,False,True,-5.16827471771362,calibrated prediction,-5.16827471771362,-5.059290219116219
+STING agonist-1,-4.950305720518818,calibrated prediction,Alectinib,targeted,False,True,-5.206463138553849,calibrated prediction,-5.206463138553849,-5.078384429536333
+STING agonist-1,-4.950305720518818,calibrated prediction,Pazopanib,targeted,False,True,-5.259637310505756,ChEMBL (median),-5.259637310505756,-5.104971515512287
+STING agonist-1,-4.950305720518818,calibrated prediction,Cabozantinib,targeted,False,True,-5.2839966563652006,ChEMBL (median),-5.2839966563652006,-5.117151188442009
+STING agonist-1,-4.950305720518818,calibrated prediction,Regorafenib,targeted,False,True,-5.355751268395936,calibrated prediction,-5.355751268395936,-5.153028494457377
+STING agonist-1,-4.950305720518818,calibrated prediction,Lapatinib,targeted,False,True,-5.3872161432802645,PubChem + ChEMBL (median),-5.3872161432802645,-5.168760931899541
+STING agonist-1,-4.950305720518818,calibrated prediction,Venetoclax,targeted,False,True,-5.617021981805384,ChEMBL (median),-5.617021981805384,-5.2836638511621015
+STING agonist-1,-4.950305720518818,calibrated prediction,Temsirolimus,targeted,False,True,-5.641897102119264,PubChem (median),-5.641897102119264,-5.296101411319041
+STING agonist-1,-4.950305720518818,calibrated prediction,Nilotinib,targeted,False,True,-5.689649273235806,PubChem + ChEMBL (median),-5.689649273235806,-5.319977496877312
+STING agonist-1,-4.950305720518818,calibrated prediction,Sirolimus,targeted,False,True,-5.72298893807697,PubChem + ChEMBL (median),-5.72298893807697,-5.336647329297894
+STING agonist-1,-4.950305720518818,calibrated prediction,Toremifene,hormonal,False,True,-5.996769563887706,PubChem (median),-5.996769563887706,-5.4735376422032616
+STING agonist-1,-4.950305720518818,calibrated prediction,Estramustine,alkylator,True,True,-6.058397428156429,PubChem (median),-6.058397428156429,-5.5043515743376235
+STING agonist-1,-4.950305720518818,calibrated prediction,Axitinib,targeted,False,True,-6.293563512239231,PubChem + ChEMBL (median),-6.293563512239231,-5.621934616379025
+STING agonist-1,-4.950305720518818,calibrated prediction,Paclitaxel,tubulin_stabilizer,True,True,-6.329356176951977,PubChem + ChEMBL (median),-6.329356176951977,-5.639830948735398
+STING agonist-1,-4.950305720518818,calibrated prediction,Bexarotene,retinoid,False,True,-6.3689990671211065,PubChem (median),-6.3689990671211065,-5.659652393819963
+STING agonist-1,-4.950305720518818,calibrated prediction,Mitotane,alkylator,True,True,-6.5052,AqSolDB,-6.5052,-5.727752860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Sorafenib,targeted,False,True,-6.6672950838,AqSolDB,-6.6672950838,-5.8088004021594095
+STING agonist-1,-4.950305720518818,calibrated prediction,Tamoxifen,hormonal,False,True,-8.49,AqSolDB,-8.49,-6.720152860259409
+STING agonist-1,-4.950305720518818,calibrated prediction,Valrubicin,anthracycline,False,True,-9.328049649401322,PubChem (median),-9.328049649401322,-7.13917768496007
+diABZI,-3.2969540901461873,calibrated prediction,Hydroxyurea,antimetabolite,True,True,1.1189,AqSolDB,-3.2969540901461873,-1.0890270450730937
+diABZI,-3.2969540901461873,calibrated prediction,Vinorelbine,tubulin_destabilizer,True,True,0.10849209096747224,PubChem (median),-3.2969540901461873,-1.5942309995893575
+diABZI,-3.2969540901461873,calibrated prediction,Thiotepa,alkylator,True,True,0.0018,AqSolDB,-3.2969540901461873,-1.6475770450730938
+diABZI,-3.2969540901461873,calibrated prediction,Treosulfan,alkylator,True,True,-0.5219704283874373,PubChem (median),-3.2969540901461873,-1.9094622592668125
+diABZI,-3.2969540901461873,calibrated prediction,Cytarabine,antimetabolite,True,True,-0.744523388027704,PubChem (median),-3.2969540901461873,-2.0207387390869456
+diABZI,-3.2969540901461873,calibrated prediction,Floxuridine,antimetabolite,True,True,-0.7806173014329408,PubChem (median),-3.2969540901461873,-2.038785695789564
+diABZI,-3.2969540901461873,calibrated prediction,Cyclophosphamide,alkylator,True,True,-0.8147,AqSolDB,-3.2969540901461873,-2.0558270450730936
+diABZI,-3.2969540901461873,calibrated prediction,Streptozotocin,alkylator,True,True,-0.8985647386473302,PubChem (median),-3.2969540901461873,-2.0977594143967586
+diABZI,-3.2969540901461873,calibrated prediction,Pentostatin,antimetabolite,True,True,-0.9138850770046476,PubChem (median),-3.2969540901461873,-2.1054195835754177
+diABZI,-3.2969540901461873,calibrated prediction,Arsenic trioxide,differentiating,True,True,-1.0658673771497764,PubChem (median),-3.2969540901461873,-2.181410733647982
+diABZI,-3.2969540901461873,calibrated prediction,5-Fluorouracil,antimetabolite,True,True,-1.0689,AqSolDB,-3.2969540901461873,-2.1829270450730935
+diABZI,-3.2969540901461873,calibrated prediction,Gemcitabine,antimetabolite,True,True,-1.071981021893757,PubChem (median),-3.2969540901461873,-2.184467556019972
+diABZI,-3.2969540901461873,calibrated prediction,Mechlorethamine,alkylator,True,True,-1.1141,AqSolDB,-3.2969540901461873,-2.2055270450730937
+diABZI,-3.2969540901461873,calibrated prediction,Ifosfamide,alkylator,True,True,-1.2406973157931727,PubChem (median),-3.2969540901461873,-2.26882570296968
+diABZI,-3.2969540901461873,calibrated prediction,Azacitidine,antimetabolite,True,True,-1.3049727381777634,PubChem + ChEMBL (median),-3.2969540901461873,-2.3009634141619753
+diABZI,-3.2969540901461873,calibrated prediction,Nelarabine,antimetabolite,True,True,-1.3301377438170399,PubChem (median),-3.2969540901461873,-2.3135459169816137
+diABZI,-3.2969540901461873,calibrated prediction,Mitomycin C,dna_alkylator,True,True,-1.559103472111628,PubChem (median),-3.2969540901461873,-2.4280287811289076
+diABZI,-3.2969540901461873,calibrated prediction,Temozolomide,alkylator,True,True,-1.5814285600602838,PubChem (median),-3.2969540901461873,-2.4391913251032356
+diABZI,-3.2969540901461873,calibrated prediction,Decitabine,antimetabolite,True,True,-1.617968175368655,PubChem (median),-3.2969540901461873,-2.4574611327574214
+diABZI,-3.2969540901461873,calibrated prediction,Fludarabine,antimetabolite,True,True,-1.6444152720473317,calibrated prediction,-3.2969540901461873,-2.4706846810967598
+diABZI,-3.2969540901461873,calibrated prediction,Trifluridine,antimetabolite,True,True,-1.6461604026352896,PubChem (median),-3.2969540901461873,-2.4715572463907387
+diABZI,-3.2969540901461873,calibrated prediction,Cladribine,antimetabolite,True,True,-1.653122833915049,PubChem (median),-3.2969540901461873,-2.4750384620306183
+diABZI,-3.2969540901461873,calibrated prediction,Panobinostat,targeted,False,True,-1.6989700043360187,ChEMBL (median),-3.2969540901461873,-2.497962047241103
+diABZI,-3.2969540901461873,calibrated prediction,Carboplatin,platinum,True,True,-1.7148539344311489,calibrated prediction,-3.2969540901461873,-2.505904012288668
+diABZI,-3.2969540901461873,calibrated prediction,Carmustine,alkylator,True,True,-1.7285,AqSolDB,-3.2969540901461873,-2.5127270450730936
+diABZI,-3.2969540901461873,calibrated prediction,Clofarabine,antimetabolite,True,True,-1.7931087617268675,PubChem (median),-3.2969540901461873,-2.5450314259365276
+diABZI,-3.2969540901461873,calibrated prediction,Mitoxantrone,anthracenedione,True,True,-1.8388,AqSolDB,-3.2969540901461873,-2.567877045073094
+diABZI,-3.2969540901461873,calibrated prediction,Bortezomib,proteasome,False,True,-2.0048246283213027,PubChem (median),-3.2969540901461873,-2.6508893592337452
+diABZI,-3.2969540901461873,calibrated prediction,Oxaliplatin,platinum,True,True,-2.0571421827657477,calibrated prediction,-3.2969540901461873,-2.6770481364559675
+diABZI,-3.2969540901461873,calibrated prediction,Lobaplatin,platinum,True,True,-2.0640767489213525,calibrated prediction,-3.2969540901461873,-2.68051541953377
+diABZI,-3.2969540901461873,calibrated prediction,Daunorubicin,anthracycline,True,True,-2.0850494716509598,PubChem (median),-3.2969540901461873,-2.6910017808985733
+diABZI,-3.2969540901461873,calibrated prediction,Capecitabine,antimetabolite,True,True,-2.1508099689900453,PubChem (median),-3.2969540901461873,-2.7238820295681165
+diABZI,-3.2969540901461873,calibrated prediction,Busulfan,alkylator,True,True,-2.27,AqSolDB,-3.2969540901461873,-2.7834770450730937
+diABZI,-3.2969540901461873,calibrated prediction,Cisplatin,platinum,True,True,-2.2776854877171884,calibrated prediction,-3.2969540901461873,-2.787319788931688
+diABZI,-3.2969540901461873,calibrated prediction,Uramustine,alkylator,False,True,-2.2810006371743663,PubChem (median),-3.2969540901461873,-2.788977363660277
+diABZI,-3.2969540901461873,calibrated prediction,Ixazomib,proteasome,False,True,-2.407676244293019,calibrated prediction,-3.2969540901461873,-2.8523151672196034
+diABZI,-3.2969540901461873,calibrated prediction,Doxorubicin,anthracycline,True,True,-2.434189529045997,PubChem + ChEMBL (median),-3.2969540901461873,-2.8655718095960925
+diABZI,-3.2969540901461873,calibrated prediction,Tretinoin,differentiating,False,True,-2.477760644354878,PubChem (median),-3.2969540901461873,-2.887357367250533
+diABZI,-3.2969540901461873,calibrated prediction,Nedaplatin,platinum,True,True,-2.5206481405521592,calibrated prediction,-3.2969540901461873,-2.9088011153491733
+diABZI,-3.2969540901461873,calibrated prediction,Duvelisib,targeted,False,True,-2.6200027258917875,PubChem (median),-3.2969540901461873,-2.9584784080189874
+diABZI,-3.2969540901461873,calibrated prediction,Topotecan,topoisomerase_I,True,True,-2.6247491495924082,PubChem + ChEMBL (median),-3.2969540901461873,-2.960851619869298
+diABZI,-3.2969540901461873,calibrated prediction,Niraparib,targeted,False,True,-2.660589045460454,ChEMBL (median),-3.2969540901461873,-2.978771567803321
+diABZI,-3.2969540901461873,calibrated prediction,Epirubicin,anthracycline,True,True,-2.6633375174038534,PubChem (median),-3.2969540901461873,-2.98014580377502
+diABZI,-3.2969540901461873,calibrated prediction,Thalidomide,imid,False,True,-2.6758,AqSolDB,-3.2969540901461873,-2.9863770450730938
+diABZI,-3.2969540901461873,calibrated prediction,Melphalan,alkylator,True,True,-2.7076501308187773,PubChem (median),-3.2969540901461873,-3.002302110482482
+diABZI,-3.2969540901461873,calibrated prediction,Lenalidomide,imid,False,True,-2.7147738879334544,PubChem + ChEMBL (median),-3.2969540901461873,-3.005863989039821
+diABZI,-3.2969540901461873,calibrated prediction,Gilteritinib,targeted,False,True,-2.742508322626412,PubChem (median),-3.2969540901461873,-3.0197312063862998
+diABZI,-3.2969540901461873,calibrated prediction,Midostaurin,targeted,False,True,-2.7563690605491376,PubChem (median),-3.2969540901461873,-3.0266615753476627
+diABZI,-3.2969540901461873,calibrated prediction,Dacarbazine,alkylator,True,True,-2.7605173845486712,PubChem (median),-3.2969540901461873,-3.0287357373474295
+diABZI,-3.2969540901461873,calibrated prediction,Copanlisib,targeted,False,True,-2.7618332894281696,calibrated prediction,-3.2969540901461873,-3.0293936897871783
+diABZI,-3.2969540901461873,calibrated prediction,Ivosidenib,targeted,False,True,-2.7656462062689844,PubChem (median),-3.2969540901461873,-3.0313001482075856
+diABZI,-3.2969540901461873,calibrated prediction,Rucaparib,targeted,False,True,-2.789860239576446,ChEMBL (median),-3.2969540901461873,-3.043407164861317
+diABZI,-3.2969540901461873,calibrated prediction,Idarubicin,anthracycline,True,True,-2.8091757847460084,PubChem (median),-3.2969540901461873,-3.0530649374460976
+diABZI,-3.2969540901461873,calibrated prediction,Procarbazine,alkylator,True,True,-2.864991844569774,PubChem (median),-3.2969540901461873,-3.0809729673579804
+diABZI,-3.2969540901461873,calibrated prediction,Belotecan,topoisomerase_I,True,True,-2.8980861757189396,calibrated prediction,-3.2969540901461873,-3.0975201329325635
+diABZI,-3.2969540901461873,calibrated prediction,6-Mercaptopurine,antimetabolite,True,True,-2.95,AqSolDB,-3.2969540901461873,-3.123477045073094
+diABZI,-3.2969540901461873,calibrated prediction,Adagrasib,targeted,False,True,-3.0267820668301635,ChEMBL (median),-3.2969540901461873,-3.161868078488175
+diABZI,-3.2969540901461873,calibrated prediction,Encorafenib,targeted,False,True,-3.0298965892259657,calibrated prediction,-3.2969540901461873,-3.1634253396860768
+diABZI,-3.2969540901461873,calibrated prediction,Methotrexate,antimetabolite,True,True,-3.034067743253984,PubChem + ChEMBL (median),-3.2969540901461873,-3.165510916700086
+diABZI,-3.2969540901461873,calibrated prediction,Brigatinib,targeted,False,True,-3.0816570307990023,ChEMBL (median),-3.2969540901461873,-3.1893055604725946
+diABZI,-3.2969540901461873,calibrated prediction,Pralatrexate,antimetabolite,True,True,-3.101673125810609,calibrated prediction,-3.2969540901461873,-3.1993136079783984
+diABZI,-3.2969540901461873,calibrated prediction,Idelalisib,targeted,False,True,-3.1184999464315313,PubChem (median),-3.2969540901461873,-3.2077270182888595
+diABZI,-3.2969540901461873,calibrated prediction,Dactinomycin,rna_inhibitor,True,True,-3.147250276382323,PubChem (median),-3.2969540901461873,-3.222102183264255
+diABZI,-3.2969540901461873,calibrated prediction,Prednisolone,steroid,True,True,-3.1784471289,AqSolDB,-3.2969540901461873,-3.2377006095230936
+diABZI,-3.2969540901461873,calibrated prediction,Pemetrexed,antimetabolite,True,True,-3.2074056513114786,calibrated prediction,-3.2969540901461873,-3.252179870728833
+diABZI,-3.2969540901461873,calibrated prediction,Anastrozole,hormonal,False,True,-3.207835890354202,PubChem (median),-3.2969540901461873,-3.2523949902501945
+diABZI,-3.2969540901461873,calibrated prediction,Belinostat,targeted,False,True,-3.2455431076945054,ChEMBL (median),-3.2969540901461873,-3.271248598920346
+diABZI,-3.2969540901461873,calibrated prediction,Carfilzomib,proteasome,False,True,-3.283831483755468,calibrated prediction,-3.2969540901461873,-3.290392786950828
+diABZI,-3.2969540901461873,calibrated prediction,Romidepsin,targeted,False,True,-3.2849394472794886,calibrated prediction,-3.2969540901461873,-3.290946768712838
+diABZI,-3.2969540901461873,calibrated prediction,Abemaciclib,targeted,False,True,-3.2960227025268516,calibrated prediction,-3.2969540901461873,-3.2964883963365192
+diABZI,-3.2969540901461873,calibrated prediction,Sotorasib,targeted,False,True,-3.3080348972326394,ChEMBL (median),-3.3080348972326394,-3.302494493689413
+diABZI,-3.2969540901461873,calibrated prediction,6-Thioguanine,antimetabolite,True,True,-3.31,AqSolDB,-3.31,-3.3034770450730937
+diABZI,-3.2969540901461873,calibrated prediction,Vorinostat,targeted,False,True,-3.312084196858878,PubChem + ChEMBL (median),-3.312084196858878,-3.3045191435025325
+diABZI,-3.2969540901461873,calibrated prediction,Altretamine,alkylator,True,True,-3.3638,AqSolDB,-3.3638,-3.3303770450730936
+diABZI,-3.2969540901461873,calibrated prediction,Lomustine,alkylator,True,True,-3.37,AqSolDB,-3.37,-3.333477045073094
+diABZI,-3.2969540901461873,calibrated prediction,Chlorambucil,alkylator,True,True,-3.4,AqSolDB,-3.4,-3.3484770450730936
+diABZI,-3.2969540901461873,calibrated prediction,Sunitinib,targeted,False,True,-3.4885797090382185,PubChem + ChEMBL (median),-3.4885797090382185,-3.392766899592203
+diABZI,-3.2969540901461873,calibrated prediction,Methylprednisolone,steroid,True,True,-3.4942,AqSolDB,-3.4942,-3.395577045073094
+diABZI,-3.2969540901461873,calibrated prediction,Pacritinib,targeted,False,True,-3.498392349703009,ChEMBL (median),-3.498392349703009,-3.3976732199245983
+diABZI,-3.2969540901461873,calibrated prediction,Prednisone,steroid,True,True,-3.509086220060663,PubChem (median),-3.509086220060663,-3.403020155103425
+diABZI,-3.2969540901461873,calibrated prediction,Ixabepilone,tubulin_stabilizer,True,True,-3.514477826460611,calibrated prediction,-3.514477826460611,-3.405715958303399
+diABZI,-3.2969540901461873,calibrated prediction,Binimetinib,targeted,False,True,-3.5421980714918453,calibrated prediction,-3.5421980714918453,-3.4195760808190165
+diABZI,-3.2969540901461873,calibrated prediction,Letrozole,hormonal,False,True,-3.5527702144556295,PubChem (median),-3.5527702144556295,-3.4248621523009084
+diABZI,-3.2969540901461873,calibrated prediction,Lorlatinib,targeted,False,True,-3.5540451482494517,calibrated prediction,-3.5540451482494517,-3.4254996191978195
+diABZI,-3.2969540901461873,calibrated prediction,Crizotinib,targeted,False,True,-3.5900668766687054,ChEMBL (median),-3.5900668766687054,-3.4435104834074464
+diABZI,-3.2969540901461873,calibrated prediction,Olaparib,targeted,False,True,-3.6213452459771167,ChEMBL (median),-3.6213452459771167,-3.4591496680616522
+diABZI,-3.2969540901461873,calibrated prediction,Dexamethasone,steroid,True,True,-3.6444,AqSolDB,-3.6444,-3.470677045073094
+diABZI,-3.2969540901461873,calibrated prediction,Etoposide,topoisomerase_II,True,True,-3.7053342295916214,PubChem + ChEMBL (median),-3.7053342295916214,-3.5011441598689044
+diABZI,-3.2969540901461873,calibrated prediction,Osimertinib,targeted,False,True,-3.7313897201696946,ChEMBL (median),-3.7313897201696946,-3.5141719051579408
+diABZI,-3.2969540901461873,calibrated prediction,Nilutamide,hormonal,False,True,-3.8023946636253134,PubChem + ChEMBL (median),-3.8023946636253134,-3.5496743768857506
+diABZI,-3.2969540901461873,calibrated prediction,Ribociclib,targeted,False,True,-3.8318577814469688,ChEMBL (median),-3.8318577814469688,-3.564405935796578
+diABZI,-3.2969540901461873,calibrated prediction,Chidamide,targeted,False,True,-3.8352963754560103,calibrated prediction,-3.8352963754560103,-3.566125232801099
+diABZI,-3.2969540901461873,calibrated prediction,Ruxolitinib,targeted,False,True,-3.8401262694502156,calibrated prediction,-3.8401262694502156,-3.5685401797982017
+diABZI,-3.2969540901461873,calibrated prediction,Dacomitinib,targeted,False,True,-3.9197704464844847,PubChem + ChEMBL (median),-3.9197704464844847,-3.608362268315336
+diABZI,-3.2969540901461873,calibrated prediction,Eribulin,tubulin_destabilizer,True,True,-3.9449917630145497,calibrated prediction,-3.9449917630145497,-3.6209729265803685
+diABZI,-3.2969540901461873,calibrated prediction,Rubitecan,topoisomerase_I,True,True,-3.9520424107330068,calibrated prediction,-3.9520424107330068,-3.624498250439597
+diABZI,-3.2969540901461873,calibrated prediction,Palbociclib,targeted,False,True,-3.9784407900395116,calibrated prediction,-3.9784407900395116,-3.6376974400928495
+diABZI,-3.2969540901461873,calibrated prediction,Afatinib,targeted,False,True,-3.9811565178732344,ChEMBL (median),-3.9811565178732344,-3.6390553040097107
+diABZI,-3.2969540901461873,calibrated prediction,Vindesine,tubulin_destabilizer,True,True,-4.032239321270649,PubChem (median),-4.032239321270649,-3.6645967057084183
+diABZI,-3.2969540901461873,calibrated prediction,Trametinib,targeted,False,True,-4.03244186971908,PubChem + ChEMBL (median),-4.03244186971908,-3.664697979932634
+diABZI,-3.2969540901461873,calibrated prediction,Vemurafenib,targeted,False,True,-4.039619922136681,PubChem + ChEMBL (median),-4.039619922136681,-3.6682870061414343
+diABZI,-3.2969540901461873,calibrated prediction,Zanubrutinib,targeted,False,True,-4.098709253170011,calibrated prediction,-4.098709253170011,-3.697831671658099
+diABZI,-3.2969540901461873,calibrated prediction,Pomalidomide,imid,False,True,-4.107905397309519,PubChem + ChEMBL (median),-4.107905397309519,-3.702429743727853
+diABZI,-3.2969540901461873,calibrated prediction,Flutamide,hormonal,False,True,-4.142392610753461,PubChem + ChEMBL (median),-4.142392610753461,-3.719673350449824
+diABZI,-3.2969540901461873,calibrated prediction,Cobimetinib,targeted,False,True,-4.1696434543113945,calibrated prediction,-4.1696434543113945,-3.7332987722287907
+diABZI,-3.2969540901461873,calibrated prediction,Vinblastine,tubulin_destabilizer,True,True,-4.188919590202326,calibrated prediction,-4.188919590202326,-3.7429368401742567
+diABZI,-3.2969540901461873,calibrated prediction,Alpelisib,targeted,False,True,-4.275724130399211,ChEMBL (median),-4.275724130399211,-3.7863391102726993
+diABZI,-3.2969540901461873,calibrated prediction,Diethylstilbestrol,hormonal,False,True,-4.3495,AqSolDB,-4.3495,-3.823227045073094
+diABZI,-3.2969540901461873,calibrated prediction,Talazoparib,targeted,False,True,-4.349743633744951,ChEMBL (median),-4.349743633744951,-3.8233488619455693
+diABZI,-3.2969540901461873,calibrated prediction,Dabrafenib,targeted,False,True,-4.383501973601101,calibrated prediction,-4.383501973601101,-3.840228031873644
+diABZI,-3.2969540901461873,calibrated prediction,Medroxyprogesterone,hormonal,False,True,-4.385011033918179,calibrated prediction,-4.385011033918179,-3.840982562032183
+diABZI,-3.2969540901461873,calibrated prediction,Megestrol,hormonal,False,True,-4.431411239883799,calibrated prediction,-4.431411239883799,-3.864182665014993
+diABZI,-3.2969540901461873,calibrated prediction,Lenvatinib,targeted,False,True,-4.433270475559916,calibrated prediction,-4.433270475559916,-3.865112282853052
+diABZI,-3.2969540901461873,calibrated prediction,Vincristine,tubulin_destabilizer,True,True,-4.439317953888622,PubChem (median),-4.439317953888622,-3.8681360220174046
+diABZI,-3.2969540901461873,calibrated prediction,Gimatecan,topoisomerase_I,True,True,-4.496023058302221,calibrated prediction,-4.496023058302221,-3.896488574224204
+diABZI,-3.2969540901461873,calibrated prediction,Imatinib,targeted,False,True,-4.520948558664446,PubChem + ChEMBL (median),-4.520948558664446,-3.908951324405317
+diABZI,-3.2969540901461873,calibrated prediction,Tirabrutinib,targeted,False,True,-4.546394894787294,calibrated prediction,-4.546394894787294,-3.9216744924667406
+diABZI,-3.2969540901461873,calibrated prediction,Acalabrutinib,targeted,False,True,-4.553095849814332,calibrated prediction,-4.553095849814332,-3.9250249699802593
+diABZI,-3.2969540901461873,calibrated prediction,Dasatinib,targeted,False,True,-4.5812249812023795,PubChem (median),-4.5812249812023795,-3.9390895356742837
+diABZI,-3.2969540901461873,calibrated prediction,Darolutamide,hormonal,False,True,-4.611543547299734,ChEMBL (median),-4.611543547299734,-3.9542488187229603
+diABZI,-3.2969540901461873,calibrated prediction,Ceritinib,targeted,False,True,-4.619788758288394,ChEMBL (median),-4.619788758288394,-3.9583714242172903
+diABZI,-3.2969540901461873,calibrated prediction,Exemestane,hormonal,False,True,-4.6374721476890475,PubChem (median),-4.6374721476890475,-3.967213118917617
+diABZI,-3.2969540901461873,calibrated prediction,Ibrutinib,targeted,False,True,-4.64395281408114,ChEMBL (median),-4.64395281408114,-3.970453452113664
+diABZI,-3.2969540901461873,calibrated prediction,Abiraterone,hormonal,False,True,-4.659580371468728,calibrated prediction,-4.659580371468728,-3.9782672308074574
+diABZI,-3.2969540901461873,calibrated prediction,Bicalutamide,hormonal,False,True,-4.666303095903638,PubChem (median),-4.666303095903638,-3.9816285930249125
+diABZI,-3.2969540901461873,calibrated prediction,Everolimus,targeted,False,True,-4.6866813539422125,calibrated prediction,-4.6866813539422125,-3.9918177220441997
+diABZI,-3.2969540901461873,calibrated prediction,Erlotinib,targeted,False,True,-4.698970004336019,PubChem + ChEMBL (median),-4.698970004336019,-3.997962047241103
+diABZI,-3.2969540901461873,calibrated prediction,Bleomycin,dna_cleaver,True,True,-4.7006840825803335,PubChem (median),-4.7006840825803335,-3.9988190863632607
+diABZI,-3.2969540901461873,calibrated prediction,Cabazitaxel,tubulin_stabilizer,True,True,-4.713165808974464,calibrated prediction,-4.713165808974464,-4.005059949560326
+diABZI,-3.2969540901461873,calibrated prediction,Enasidenib,targeted,False,True,-4.741480700514778,calibrated prediction,-4.741480700514778,-4.019217395330482
+diABZI,-3.2969540901461873,calibrated prediction,Fulvestrant,hormonal,False,True,-4.954677021213342,ChEMBL (median),-4.954677021213342,-4.125815555679765
+diABZI,-3.2969540901461873,calibrated prediction,Gefitinib,targeted,False,True,-5.045757490560675,PubChem + ChEMBL (median),-5.045757490560675,-4.171355790353431
+diABZI,-3.2969540901461873,calibrated prediction,Teniposide,topoisomerase_II,True,True,-5.046489873432096,PubChem (median),-5.046489873432096,-4.171721981789141
+diABZI,-3.2969540901461873,calibrated prediction,Apalutamide,hormonal,False,True,-5.1009522379356245,calibrated prediction,-5.1009522379356245,-4.198953164040906
+diABZI,-3.2969540901461873,calibrated prediction,Docetaxel,tubulin_stabilizer,True,True,-5.116889744663091,PubChem + ChEMBL (median),-5.116889744663091,-4.206921917404639
+diABZI,-3.2969540901461873,calibrated prediction,Enzalutamide,hormonal,False,True,-5.117747462254583,calibrated prediction,-5.117747462254583,-4.207350776200385
+diABZI,-3.2969540901461873,calibrated prediction,Fedratinib,targeted,False,True,-5.117843623501481,PubChem (median),-5.117843623501481,-4.2073988568238345
+diABZI,-3.2969540901461873,calibrated prediction,Quizartinib,targeted,False,True,-5.16827471771362,calibrated prediction,-5.16827471771362,-4.232614403929904
+diABZI,-3.2969540901461873,calibrated prediction,Alectinib,targeted,False,True,-5.206463138553849,calibrated prediction,-5.206463138553849,-4.251708614350018
+diABZI,-3.2969540901461873,calibrated prediction,Pazopanib,targeted,False,True,-5.259637310505756,ChEMBL (median),-5.259637310505756,-4.278295700325971
+diABZI,-3.2969540901461873,calibrated prediction,Cabozantinib,targeted,False,True,-5.2839966563652006,ChEMBL (median),-5.2839966563652006,-4.290475373255694
+diABZI,-3.2969540901461873,calibrated prediction,Regorafenib,targeted,False,True,-5.355751268395936,calibrated prediction,-5.355751268395936,-4.326352679271062
+diABZI,-3.2969540901461873,calibrated prediction,Lapatinib,targeted,False,True,-5.3872161432802645,PubChem + ChEMBL (median),-5.3872161432802645,-4.342085116713226
+diABZI,-3.2969540901461873,calibrated prediction,Venetoclax,targeted,False,True,-5.617021981805384,ChEMBL (median),-5.617021981805384,-4.456988035975786
+diABZI,-3.2969540901461873,calibrated prediction,Temsirolimus,targeted,False,True,-5.641897102119264,PubChem (median),-5.641897102119264,-4.469425596132726
+diABZI,-3.2969540901461873,calibrated prediction,Nilotinib,targeted,False,True,-5.689649273235806,PubChem + ChEMBL (median),-5.689649273235806,-4.493301681690997
+diABZI,-3.2969540901461873,calibrated prediction,Sirolimus,targeted,False,True,-5.72298893807697,PubChem + ChEMBL (median),-5.72298893807697,-4.509971514111578
+diABZI,-3.2969540901461873,calibrated prediction,Toremifene,hormonal,False,True,-5.996769563887706,PubChem (median),-5.996769563887706,-4.646861827016947
+diABZI,-3.2969540901461873,calibrated prediction,Estramustine,alkylator,True,True,-6.058397428156429,PubChem (median),-6.058397428156429,-4.677675759151308
+diABZI,-3.2969540901461873,calibrated prediction,Axitinib,targeted,False,True,-6.293563512239231,PubChem + ChEMBL (median),-6.293563512239231,-4.795258801192709
+diABZI,-3.2969540901461873,calibrated prediction,Paclitaxel,tubulin_stabilizer,True,True,-6.329356176951977,PubChem + ChEMBL (median),-6.329356176951977,-4.813155133549082
+diABZI,-3.2969540901461873,calibrated prediction,Bexarotene,retinoid,False,True,-6.3689990671211065,PubChem (median),-6.3689990671211065,-4.832976578633647
+diABZI,-3.2969540901461873,calibrated prediction,Mitotane,alkylator,True,True,-6.5052,AqSolDB,-6.5052,-4.901077045073094
+diABZI,-3.2969540901461873,calibrated prediction,Sorafenib,targeted,False,True,-6.6672950838,AqSolDB,-6.6672950838,-4.982124586973094
+diABZI,-3.2969540901461873,calibrated prediction,Tamoxifen,hormonal,False,True,-8.49,AqSolDB,-8.49,-5.893477045073094
+diABZI,-3.2969540901461873,calibrated prediction,Valrubicin,anthracycline,False,True,-9.328049649401322,PubChem (median),-9.328049649401322,-6.3125018697737545

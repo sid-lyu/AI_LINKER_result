@@ -1,0 +1,28 @@
+{
+  "molecules": 66,
+  "pairs": 81,
+  "agonist_tiers": {
+    "A_sting_activity": 0,
+    "B_chembl_or_drug": 0,
+    "C_quality_similarity": 0,
+    "D_fail": 81
+  },
+  "anticancer_tiers": {
+    "A_approved_or_phase": 0,
+    "B_activity_record": 0,
+    "C_quality_similarity": 0,
+    "D_fail": 81
+  },
+  "pairs_both_hard_ok": 0,
+  "pairs_strict_tierC_or_better": 0,
+  "shortlist_rows": 0,
+  "molecule_flags": {
+    "fragment_like": 60,
+    "pains": 0,
+    "brenk": 27,
+    "nih": 13,
+    "vendor": 22,
+    "chembl_record": 0,
+    "chembl_sting": 0
+  }
+}
