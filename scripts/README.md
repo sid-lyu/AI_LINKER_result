@@ -15,6 +15,9 @@ Run scripts from the repository root with Python 3.11 and the environment in `en
 | 5 | `99_anticancer_combined.py` | Combine 156 + 115; rank; pair; vendor check for curated drugs | known + expanded_vendor | `anticancer_combined_ranked.csv`, `anticancer_combined_pairs.csv` | Yes (PubChem vendor) |
 | 6 | `100_solubility_audit.py` | Apply the three solubility corrections; recompute corrected ranks/pairs | combined CSVs | in-place `logS_corrected`, `solubility_flag`, `rank_corrected`, corrected pair columns | No |
 | 7 | `101_make_paper_figures.py` | Generate Fig. 1–6 (PNG + PDF, 300 dpi) | combined ranked, evidence, library CSVs | `reports/figures/ai_screening/fig1`–`fig6` | No |
+| 8 | `102_make_jacs_style_workflow.py` | Generate the model-centric overview (workflow, parity plot, model comparison, 5-member ensemble + uncertainty, atom occlusion, calibration, 5 pairs, validation plan) | model-eval CSVs, library CSV, occlusion PNGs | `reports/figures/ai_screening/fig_ai_screening_workflow.{png,pdf}` | No (reads occlusion PNGs from 104) |
+| 9 | `103_make_jacs_style_workflow_zh.py` | Full Chinese version of the model-centric overview (WenQuanYi Zen Hei font) | model-eval CSVs, library CSV, occlusion PNGs | `reports/figures/ai_screening/fig_ai_screening_workflow_zh.{png,pdf}` | No (reads occlusion PNGs from 104) |
+| 10 | `104_atom_occlusion.py` | Atom occlusion sensitivity for Etoglucid and Hydroxyurea using the Chemprop 5-model ensemble | `data/processed/atom_occlusion_input.csv` is generated; model weights | `results/metrics/atom_occlusion_sensitivity.csv`, `reports/figures/ai_screening/occlusion_*.png` | **Yes (model weights)** |
 
 **Model weights:** `models/chemprop_solubility_ensemble` (~44 MB) is not included in this results package. The predictions used in the manuscript are already in `chembl_anticancer_all_scored.csv`. To rerun step 3, obtain the ensemble from the main project or contact the authors.
 

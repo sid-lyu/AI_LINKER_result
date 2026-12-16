@@ -72,6 +72,19 @@ Pairs for the ATC-gated ChEMBL set.
 
 Summary metrics for raw Chemprop and linear calibration (n = 114): RMSE, MAE, R², Spearman, bias.
 
+### Model validation and interpretability files
+
+| File | Meaning |
+|---|---|
+| `chemprop_ensemble_metrics.csv` | Train / valid / test metrics for the 5-model ensemble (test n=950: RMSE 1.006, MAE 0.698, R² 0.811, Spearman 0.903) |
+| `chemprop_ensemble_member_metrics.csv` | Per-member test RMSE for M1–M5 (0.999–1.055) |
+| `chemprop_ensemble_comparison.csv` | Single Chemprop vs 5-model ensemble test metrics |
+| `ensemble_uncertainty_bins.csv` | Uncertainty quartiles vs test RMSE (0.80 → 1.36) |
+| `ensemble_uncertainty_diagnostics.csv` | Ensemble uncertainty summary and coverage |
+| `results/predictions/chemprop_ensemble_test_individual.csv` | Test-set experimental logS and the five individual model predictions |
+| `atom_occlusion_sensitivity.csv` | Per-atom occlusion ΔlogS for Etoglucid and Hydroxyurea |
+| `results/predictions/atom_occlusion_predictions.csv` | Raw Chemprop predictions for the original and atom-deleted variants |
+
 ---
 
 ## 2. Negative result / Phase 2B exploratory (superseded)

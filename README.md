@@ -69,6 +69,10 @@ AI_LINKER_result/
 │   ├── SOLUBILITY_CALIBRATION.md       ← calibration model and metrics
 │   ├── PUBLIC_SOLUBILITY_SUPPLEMENT.md ← public solubility data parsing and fixes
 │   └── figures/ai_screening/
+│       ├── fig_ai_screening_workflow.{png,pdf}   ← model-centric overview (training, 5-model ensemble, validation, interpretability, 5 pairs)
+│       ├── fig_ai_screening_workflow_zh.{png,pdf} ← full Chinese version of the overview
+│       ├── occlusion_etoglucid.png              ← atom occlusion sensitivity (Etoglucid)
+│       ├── occlusion_hydroxyurea.png            ← atom occlusion sensitivity (Hydroxyurea)
 │       ├── fig1_screening_funnel.{png,pdf}
 │       ├── fig2_anticancer_ranking.{png,pdf}
 │       ├── fig3_model_calibration.{png,pdf}
